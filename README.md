@@ -17,6 +17,8 @@
 
 این مخزن به معرفی وریستور، به‌ویژه **وریستور اکسید فلزی (MOV)**، ساختار و سازوکار عملکرد آن و کاربردش در مدارهای حفاظت در برابر اضافه‌ولتاژهای گذرا می‌پردازد. محتوای راهنما برای مهندسان، طراحان الکترونیک، دانشجویان و علاقه‌مندان به طراحی مدار تهیه شده است.
 
+<p align="center"><img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="نمای کلی راهنمای انتخاب و کاربرد وریستور"></p>
+
 <p align="center">
   <img src="Images/GitHub-Assets/MES-Section-Header.svg" width="90%" alt="سرفصل‌های راهنمای وریستور">
 </p>
@@ -41,6 +43,8 @@
 - 🎨 [مشاهده مجموعه فایل‌های گرافیکی MES](./Images/GitHub-Assets/README.md)
 
 > **وضعیت فایل‌ها:** در حال حاضر فایل PDF فارسی در شاخه اصلی مخزن موجود است. نسخه PDF انگلیسی در این شاخه قرار نگرفته است؛ بنابراین برای جلوگیری از ایجاد پیوند خراب، لینک دانلود آن در این README درج نشده است.
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="وضعیت و منابع راهنمای وریستور"></p>
 
 ## چهار معیار اصلی انتخاب وریستور
 
@@ -80,6 +84,8 @@
 <p align="center">
   <img src="Images/GitHub-Assets/MES-Divider.svg" width="100%" alt="MES Divider">
 </p>
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for using the MES Varistor Guide"></p>
 
 ## تهیه و تدوین
 
